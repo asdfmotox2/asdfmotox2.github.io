@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthony Hadding — Python Automation & Data Extraction</title>
+<meta name="description" content="Freelance Python developer specializing in web scraping, AI-powered data processing, and automation pipelines. Fast delivery, production-tested tools.">
+<style>
+:root {
+  --bg: #0f1419;
+  --surface: #1a2332;
+  --border: #2d3f52;
+  --text: #e8edf3;
+  --muted: #8899aa;
+  --accent: #4fc3f7;
+  --accent2: #81c784;
+  --code-bg: #0d1b2a;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  padding: 2rem 1rem;
+}
+.container { max-width: 720px; margin: 0 auto; }
+h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+.tagline { color: var(--muted); font-size: 1.1rem; margin-bottom: 2.5rem; }
+h2 { color: var(--accent); font-size: 1.3rem; margin: 2rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+.services { display: grid; gap: 1.2rem; }
+.service {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+}
+.service h3 { color: var(--accent2); margin-bottom: 0.4rem; font-size: 1.05rem; }
+.service p { color: var(--muted); font-size: 0.95rem; }
+.stats { display: flex; gap: 2rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.stat { text-align: center; }
+.stat .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
+.stat .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.4rem;
+  font-size: 0.85rem;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+.cta {
+  margin-top: 2.5rem;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+.cta p { margin-bottom: 0.8rem; }
+.cta a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+.cta a:hover { text-decoration: underline; }
+.process { counter-reset: step; }
+.process li {
+  list-style: none;
+  padding: 0.6rem 0 0.6rem 2.5rem;
+  position: relative;
+  color: var(--muted);
+}
+.process li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.6rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  background: var(--border);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 1.6rem;
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+.tech { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.tech span {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Anthony Hadding</h1>
+<p class="tagline">Python automation &amp; AI-powered data extraction. Fast delivery, production-tested.</p>
+
+<div class="stats">
+  <div class="stat"><div class="num">10</div><div class="label">Years Engineering</div></div>
+  <div class="stat"><div class="num">24hr</div><div class="label">Typical Turnaround</div></div>
+  <div class="stat"><div class="num">44</div><div class="label">Tests Per Tool</div></div>
+</div>
+
+<h2>Services</h2>
+<div class="services">
+  <div class="service">
+    <h3>Web Scraping &amp; Data Extraction</h3>
+    <p>Configurable, paginated scrapers with rate limiting, proxy rotation, checkpoint/resume, and clean CSV/JSON output. E-commerce catalogs, directories, job boards, real estate — any public data source. $200–$800 fixed price.</p>
+  </div>
+  <div class="service">
+    <h3>AI-Powered Spreadsheet Processing</h3>
+    <p>Feed your Excel/CSV through Claude API with custom prompts, get structured results as new columns. Product classification, lead enrichment, review analysis, data categorization at scale. $400–$1,200 fixed price.</p>
+  </div>
+  <div class="service">
+    <h3>Custom Automation Pipelines</h3>
+    <p>Python + API integrations connecting your data sources to your workflows. Make.com, n8n, Zapier, or standalone scripts. Ongoing work at $75/hr.</p>
+  </div>
+</div>
+
+<h2>Tech Stack</h2>
+<div class="tech">
+  <span>Python</span>
+  <span>Claude API</span>
+  <span>BeautifulSoup</span>
+  <span>Playwright</span>
+  <span>requests</span>
+  <span>pandas</span>
+  <span>openpyxl</span>
+  <span>OpenAI API</span>
+  <span>Make.com</span>
+  <span>n8n</span>
+</div>
+
+<h2>How I Work</h2>
+<ol class="process">
+  <li>You describe the data source or workflow you need automated</li>
+  <li>I send a dry-run sample (usually within hours) so you can verify output format</li>
+  <li>I deliver the complete, tested solution with documentation</li>
+  <li>1 week of free bug fixes after delivery</li>
+</ol>
+
+<div class="cta">
+  <p>Ready to automate? Send me your data source URL or workflow description.</p>
+  <a href="mailto:asdfmotox2@gmail.com">asdfmotox2@gmail.com</a>
+</div>
+
+<footer>Berkeley, CA &middot; Available for immediate start &middot; PST timezone</footer>
+
+</div>
+</body>
+</html>
